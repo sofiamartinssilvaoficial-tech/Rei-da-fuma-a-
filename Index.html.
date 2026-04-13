@@ -1,0 +1,173 @@
+
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rei da Fumaça - O Melhor para sua Sessão</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f0f0f;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1a1a1a;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #f39c12;
+        }
+        header h1 {
+            color: #f39c12;
+            margin: 0;
+            font-size: 28pt;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        .banner {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1511211051515-546199346613?q=80&w=1000&auto=format&fit=crop');
+            height: 200px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .container {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .grid-produtos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card-produto {
+            background-color: #1e1e1e;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid #333;
+            transition: transform 0.3s;
+        }
+        .card-produto img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        .info-produto {
+            padding: 15px;
+            text-align: center;
+        }
+        .info-produto h3 {
+            margin: 10px 0;
+            font-size: 14pt;
+        }
+        .preco {
+            color: #2ecc71;
+            font-size: 16pt;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .btn-comprar {
+            display: block;
+            background-color: #f39c12;
+            color: #000;
+            text-decoration: none;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #1a1a1a;
+            margin-top: 50px;
+            font-size: 10pt;
+            color: #777;
+        }
+        .highlight {
+            color: #f39c12;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>REI DA FUMAÇA</h1>
+        <p>A maior variedade com entrega garantida</p>
+    </header>
+
+    <div class="banner">
+        <h2>Produtos Premium para sua Experiência</h2>
+    </div>
+
+    <div class="container">
+        <div class="intro">
+            <h2>Catálogo de Produtos</h2>
+            <p>Selecione o item desejado e finalize seu pedido diretamente conosco para garantir o melhor preço.</p>
+        </div>
+
+        <div class="grid-produtos">
+            <div class="card-produto">
+                <img src="https://images.unsplash.com/photo-1614362196531-18e392683935?q=80&w=400" alt="Pod">
+                <div class="info-produto">
+                    <h3>Pod Descartável (Diversos Sabores)</h3>
+                    <div class="preco">R$ 65,00</div>
+                    <a href="https://wa.me/SEUNUMERO" class="btn-comprar">Pedir Agora</a>
+                </div>
+            </div>
+
+            <div class="card-produto">
+                <img src="https://images.unsplash.com/photo-1542841791-1925b02a2bcc?q=80&w=400" alt="Essência">
+                <div class="info-produto">
+                    <h3>Essência Premium Zomo</h3>
+                    <div class="preco">R$ 18,00</div>
+                    <a href="https://wa.me/SEUNUMERO" class="btn-comprar">Pedir Agora</a>
+                </div>
+            </div>
+
+            <div class="card-produto">
+                <img src="https://images.unsplash.com/photo-1621252179027-94459d278660?q=80&w=400" alt="Carvão">
+                <div class="info-produto">
+                    <h3>Carvão de Coco 1KG</h3>
+                    <div class="preco">R$ 45,00</div>
+                    <a href="https://wa.me/SEUNUMERO" class="btn-comprar">Pedir Agora</a>
+                </div>
+            </div>
+
+            <div class="card-produto">
+                <img src="https://images.unsplash.com/photo-1510073245455-d162a056a57c?q=80&w=400" alt="Narguilé">
+                <div class="info-produto">
+                    <h3>Kit Narguilé Completo</h3>
+                    <div class="preco">R$ 320,00</div>
+                    <a href="https://wa.me/SEUNUMERO" class="btn-comprar">Pedir Agora</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 REI DA FUMAÇA - Todos os direitos reservados.</p>
+        <p>Venda proibida para menores de 18 anos.</p>
+    </footer>
+
+</body>
+</html>
+
+
+
